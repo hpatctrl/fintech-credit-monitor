@@ -48,3 +48,6 @@ Charge-off and delinquency trend, reserve build or release, origination-year or 
 - [Other filings, link]
 
 Metrics follow [METHODOLOGY.md](../../METHODOLOGY.md). Estimates are labeled. Corrections, if any, are noted below with dates.
+
+---
+*© 2026 Hiren Patel, Three Lever Advisory. Licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): share and quote with credit; no commercial reuse without permission.*

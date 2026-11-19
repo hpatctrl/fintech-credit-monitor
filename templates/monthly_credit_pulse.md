@@ -53,3 +53,6 @@ One short paragraph each for lenders, partner banks and credit unions, and inves
 ## Sources
 
 [Links to every 10-D, 8-K and macro release used.]
+
+---
+*© 2026 Hiren Patel, Three Lever Advisory. Licensed [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): share and quote with credit; no commercial reuse without permission.*

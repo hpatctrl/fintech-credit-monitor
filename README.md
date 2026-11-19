@@ -71,4 +71,6 @@ Contact: [linkedin.com/in/hdpatel](https://www.linkedin.com/in/hdpatel)
 
 ## License
 
-Code: MIT ([LICENSE](LICENSE)). Reports and written analysis: CC BY 4.0, credit "Hiren Patel, Three Lever Advisory." Source filings belong to their filers; rating agency reports are cited, never redistributed.
+- **Code** (everything in `src/` and `tests/`): MIT ([LICENSE](LICENSE)). Use it freely, keep the copyright notice.
+- **Reports and written analysis** (everything in `reports/`, plus the methodology and templates): [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Share and quote freely with credit to "Hiren Patel, Three Lever Advisory"; commercial reuse or resale needs written permission.
+- **Sources:** SEC filings belong to their filers. Rating agency reports are cited and summarized, never redistributed.

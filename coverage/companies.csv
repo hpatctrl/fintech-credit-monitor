@@ -1,0 +1,45 @@
+name,ticker_or_shelf,entity_type,segment,sources,cadence,priority,notes
+Dave,DAVE,company,Cash advance and nonprime,10-Q;10-K;earnings deck,quarterly,A,ExtraCash loss and delinquency; launch report Dec 2026
+OppFi,OPFI,company,Cash advance and nonprime,10-Q;10-K;earnings deck,quarterly,A,Bank-partner installment loans; launch report Dec 2026
+Chime,CHYM,company,Cash advance and nonprime,10-Q;10-K;earnings deck,quarterly,B,MyPay advances; cash advance benchmark
+Upbound,UPBD,company,Cash advance and nonprime,10-Q;10-K;earnings deck,quarterly,A,Acima lease-to-own and Brigit
+Katapult,KPLT,company,Cash advance and nonprime,10-Q;10-K,quarterly,A,Lease-to-own at checkout
+FirstCash,FCFS,company,Cash advance and nonprime,10-Q;10-K;earnings deck,quarterly,A,American First Finance point-of-sale
+OneMain,OMF,company,Cash advance and nonprime,10-Q;10-K;earnings deck,quarterly,B,Nonprime installment benchmark
+Oportun,OPRT,company,Cash advance and nonprime,10-Q;10-K;earnings deck,quarterly,B,Thin-file personal loans
+Enova,ENVA,company,Cash advance and nonprime,10-Q;10-K;earnings deck,quarterly,B,Online consumer and small-business loans
+Regional Management,RM,company,Cash advance and nonprime,10-Q;10-K,quarterly,B,Branch and digital installment
+Capital One,COF,company,Cards and co-brand,10-Q;10-K;monthly 8-K,monthly+quarterly,A,Card benchmark; includes Discover since May 2025
+Synchrony,SYF,company,Cards and co-brand,10-Q;10-K;monthly 8-K,monthly+quarterly,A,Private-label and co-brand benchmark
+Bread Financial,BFH,company,Cards and co-brand,10-Q;10-K;monthly 8-K,monthly+quarterly,A,Private-label and co-brand
+Atlanticus,ATLC,company,Cards and co-brand,10-Q;10-K,quarterly,A,Subprime cards via bank partners
+Upstart,UPST,company,Marketplaces and BNPL,10-Q;10-K;earnings deck,quarterly,B,AI lending marketplace
+LendingClub,LC,company,Marketplaces and BNPL,10-Q;10-K;earnings deck,quarterly,B,Personal loans; a bank
+SoFi,SOFI,company,Marketplaces and BNPL,10-Q;10-K;earnings deck,quarterly,B,Personal and student loans; a bank
+Affirm,AFRM,company,Marketplaces and BNPL,10-Q;10-K;earnings deck,quarterly,B,Buy now pay later and Affirm Card
+Pagaya,PGY,company,Marketplaces and BNPL,10-Q;10-K;earnings deck,quarterly,B,AI lending network; frequent 144A securitizer
+Sezzle,SEZL,company,Marketplaces and BNPL,10-Q;10-K,quarterly,B,Buy now pay later
+Ally,ALLY,company,Auto,10-Q;10-K,quarterly,B,Prime and near-prime auto; a bank
+Credit Acceptance,CACC,company,Auto,10-Q;10-K,quarterly,B,Subprime auto; forecast vs realized collections
+CarMax,KMX,company,Auto,10-Q;10-K,quarterly,B,CarMax Auto Finance
+Carvana,CVNA,company,Auto,10-Q;10-K,quarterly,B,Online auto retail and finance
+The Bancorp,TBBK,company,Partner and regional banks,10-Q;10-K;call report,quarterly,A,Credit sponsorship growth
+FinWise,FINW,company,Partner and regional banks,10-Q;10-K;call report,quarterly,A,Fintech lending programs
+Pathward,CASH,company,Partner and regional banks,10-Q;10-K;call report,quarterly,A,Partner bank
+Coastal Financial,CCB,company,Partner and regional banks,10-Q;10-K;call report,quarterly,A,CCBX partner division
+Customers Bancorp,CUBI,company,Partner and regional banks,10-Q;10-K;call report,quarterly,A,Consumer installment and fintech
+Fifth Third,FITB,company,Partner and regional banks,10-Q;10-K;call report,quarterly,A,Newline embedded finance
+Triumph Financial,TFIN,company,Partner and regional banks,10-Q;10-K;call report,quarterly,A,Factoring and freight payments
+Exeter Automobile Receivables Trust,EART,trust,Auto,10-D;ABS-EE loan-level,monthly,A,Sponsor Exeter Finance (private); deep dive Jan 2027
+Santander Drive Auto Receivables Trust,SDART,trust,Auto,10-D;ABS-EE loan-level,monthly,A,Sponsor Santander Consumer USA
+Carvana Auto Receivables Trust,CRVNA,trust,Auto,10-D;ABS-EE loan-level,monthly,B,Prime and nonprime shelves
+AmeriCredit Automobile Receivables Trust,AMCAR,trust,Auto,10-D;ABS-EE loan-level,monthly,B,GM Financial subprime
+Ally Auto Receivables Trust,ALLYA,trust,Auto,10-D;ABS-EE loan-level,monthly,B,Prime comparison
+CarMax Auto Owner Trust,CARMX,trust,Auto,10-D;ABS-EE loan-level,monthly,B,Prime comparison
+Capital One Multi-asset Execution Trust,COMET,trust,Cards and co-brand,10-D pool-level,monthly,A,Capital One card trust
+Discover Card Execution Note Trust,DCENT,trust,Cards and co-brand,10-D pool-level,monthly,A,Now sponsored by Capital One
+Synchrony Card Issuance Trust,SYNIT,trust,Cards and co-brand,10-D pool-level,monthly,A,Private-label and co-brand
+World Financial Network Credit Card Master Note Trust,WFNMT,trust,Cards and co-brand,10-D pool-level,monthly,A,Bread Financial; retailer mix by program
+American Express Credit Account Master Trust,AMXCA,trust,Cards and co-brand,10-D pool-level,monthly,B,Prime card benchmark
+Citibank Credit Card Issuance Trust,CCCIT,trust,Cards and co-brand,10-D pool-level,monthly,B,Prime card benchmark
+Chase Issuance Trust,CHAIT,trust,Cards and co-brand,10-D pool-level,monthly,B,Prime card benchmark

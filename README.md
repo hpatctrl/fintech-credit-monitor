@@ -47,7 +47,7 @@ Coverage starts with 8 to 10 company reports a quarter and grows as the cadence 
 
 ## How it's built
 
-An AI agent team does the collection and first-pass analysis; every number is checked by an independent validator agent and by me before publishing. Agent definitions are in [`.claude/agents/`](.claude/agents/). Data tools are in [`src/`](src/):
+An AI agent team drafts every report on a fixed schedule; every number is checked by an independent validator agent, and nothing publishes until I review and approve it (see [WORKFLOW.md](WORKFLOW.md)). Agent definitions are in [`.claude/agents/`](.claude/agents/). Data tools are in [`src/`](src/):
 
 - `src/edgar.py`: a small, polite SEC EDGAR client (declared user agent, rate-limited under the SEC's 10 requests/second fair-access limit) that lists filings, downloads documents and pulls XBRL facts.
 - `src/metrics.py`: standard credit metric calculations (annualized charge-off rate, delinquency rate, reserve coverage, cumulative net loss by vintage, card trust excess spread).
